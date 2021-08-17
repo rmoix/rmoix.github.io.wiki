@@ -83,9 +83,9 @@ Límits de fitxer:
 * Large file support when using SDXC card
 
 ## Referències  
-[EBU – Tech 3335 - Assessment of a JVC GY HM600 camera](https://www.dropbox.com/s/82gfgjeh80nq4f4/tech3335_s07.pdf?dl=0)  
-[Servei Tècnic - Adoro Video](http://www.adorovideo.com)
-[Firmware 4.10](https://www.dropbox.com/s/cbmbpekxx88r589/gyhm600u_v0410.zip?dl=0)
-[Manual usuari](https://www.dropbox.com/s/weudioyuhol9ild/gyhm600_instructions_LST1463-001A.pdf?dl=0)
+[EBU – Tech 3335 - Assessment of a JVC GY HM600 camera](https://www.dropbox.com/s/82gfgjeh80nq4f4/tech3335_s07.pdf?dl=0)    
+[Servei Tècnic - Adoro Video](http://www.adorovideo.com)  
+[Firmware 4.10](https://www.dropbox.com/s/cbmbpekxx88r589/gyhm600u_v0410.zip?dl=0)  
+[Manual usuari](https://www.dropbox.com/s/weudioyuhol9ild/gyhm600_instructions_LST1463-001A.pdf?dl=0)  
 
 
