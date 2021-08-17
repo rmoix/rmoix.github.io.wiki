@@ -70,7 +70,7 @@ Límits de fitxer:
 
 Version: V0410, Release Date: 2017-03-16
 
-### Firmware V0410 March 2017
+### 4.10 March 2017
 * Add Focus Ring Control menu to Camera Function with choice of Constant or Adaptive
 * Add Shutter SW menu to Camera Function with choice of Enable or Disable
 * Fix no audio from headphone output on 1080/60p recording
@@ -85,4 +85,5 @@ Version: V0410, Release Date: 2017-03-16
 
 ## Referències  
 EBU – Tech 3335 - Assessment of a JVC GY HM600 camera
+Servei Tècnic: http://www.adorovideo.com
 
