@@ -63,7 +63,24 @@ Límits de fitxer:
 * NTFS - 16EB
 
 ## Firmware
+### 3.06 July 2014
+* 1080 60p recording modes
+* 50Mbps Extreme High Quality (XHQ) recording with H.264 (.mov files)
+* Large file support when using SDXC card
 
+Version: V0410, Release Date: 2017-03-16
+
+### Firmware V0410 March 2017
+* Add Focus Ring Control menu to Camera Function with choice of Constant or Adaptive
+* Add Shutter SW menu to Camera Function with choice of Enable or Disable
+* Fix no audio from headphone output on 1080/60p recording
+* Modify lens control to improve lens behavior during zoom stop
+* Improved AF function
+* Bug fix for SD card detection
+* Add Zebra icon indication on LCD
+* Ease Function on preset zoom for smooth start and stop of zooming
+* Color change for simultaneous use of Zebra and Focus Assist
+* Stable operation at low temperature
 
 
 ## Referències  
