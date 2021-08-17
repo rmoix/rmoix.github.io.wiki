@@ -65,14 +65,7 @@ Límits de fitxer:
 * NTFS - 16EB
 
 ## Firmware
-### 3.06 July 2014
-* 1080 60p recording modes
-* 50Mbps Extreme High Quality (XHQ) recording with H.264 (.mov files)
-* Large file support when using SDXC card
-
-Version: V0410, Release Date: 2017-03-16
-
-### 4.10 March 2017
+**4.10 March 2017**
 * Add Focus Ring Control menu to Camera Function with choice of Constant or Adaptive
 * Add Shutter SW menu to Camera Function with choice of Enable or Disable
 * Fix no audio from headphone output on 1080/60p recording
@@ -84,8 +77,13 @@ Version: V0410, Release Date: 2017-03-16
 * Color change for simultaneous use of Zebra and Focus Assist
 * Stable operation at low temperature
 
+**3.06 July 2014**
+* 1080 60p recording modes
+* 50Mbps Extreme High Quality (XHQ) recording with H.264 (.mov files)
+* Large file support when using SDXC card
+
 
 ## Referències  
-EBU – Tech 3335 - Assessment of a JVC GY HM600 camera  
-Servei Tècnic: http://www.adorovideo.com
+[EBU – Tech 3335 - Assessment of a JVC GY HM600 camera](https://www.dropbox.com/s/82gfgjeh80nq4f4/tech3335_s07.pdf?dl=0)  
+[Servei Tècnic - Adoro Video](http://www.adorovideo.com)
 
