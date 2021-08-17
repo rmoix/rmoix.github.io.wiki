@@ -1,4 +1,4 @@
-# Manual JVC GY-HM600
+# JVC GY-HM600
 
 ### Configuració recomanada per defecte
 * `WB:` Preset 5600K o manual
