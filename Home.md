@@ -1,6 +1,6 @@
 # Manual JVC GY-HM600
 
-Mode de gravació:
+### Configuració recomanada per defecte
 * `WB:` Preset 5600K o manual
 * `Iris:` Auto
 * `Gain:` 0dB
@@ -14,9 +14,17 @@ Mode de gravació:
 `Mem B:` ajust manual  
 `Mem A:` ajust manual  
 `PRESET:` 5600K  
-
 > Nota: posem switch a PRESET i si toquem el boto de fer el balanç anem conmutant entre 5600 i 3200
 
+### Shutter Speed
+* OFF  
+* ON (manual o auto)  
+> Nota: activar manual apretant el botó del centre. Qualsevol mode excepte el Auto (A)
+
+### AE (Auto Exposure)
+S'ajusta amb les fletxes dreta, esquerra
+
+> The AE Level is a way to put the exposure settings well within your control. Because there are many variations in lighting, cameras don’t always get the exposure just right. AE is a form of exposure compensation that lets you adjust in “plus/minus” settings how much lighter or darker you want the exposure to be. The actual exposure settings are not changed, but rather you’re just telling the camera that you want to adjust what it’s calculating for proper exposure. For example, if you’re photographing a person on a bright sunny day with a bright background, the camera will calculate the exposure based on mostly the bright light. What you will end up with is a person who appears dark, or backlit. If you dial up the AE numbers, you can make the person appear brighter.
 
 ## Configuracions estàtiques
 
@@ -41,6 +49,20 @@ Mode de gravació:
 * `Format:` Quicktime (H.264)  
 * `Resolution:` 1080p50 (XHQ), 4:2:2, 8 bits, 50Mbps 
 
+## Targetes SD:
+`SDHC` ("High Capacity", max 32GB, FAT32 which has a max file size of 4 GB)  
+`SDXC` ("Extended Capacity", max 2TB, exFAT)  
+
+Utilitzar targeta SDXC, i configurar `System > Record Set > 4G Spanning: OFF`. Formatejar targeta. Ara la targeta és exFAT i no tindrà límit de 4GB per fitxer. 164min en targeta de 64GB.
+
+> Las tarjetas SDXC disponen de una estructura de archivos exFAT que les habilita a crear archivos de gran tamaño, estos archivos pueden no ser reconocidos o manejados por algunos ordenadores o equipos de edición, para evitar este inconveniente y poder disfrutar de las enormes capacidades que nos brindan las tarjetas SDXC en comparación con las SDHC (32Gb) el camcorder al activar la función "ON" crea archivos con un tamaño máximo de 4GB compatibilizándolos con la estructura de archivos FAT32 de las tarjetas SDHC y de equipos que no acepten exFAT.
+
+Límits de fitxer:
+* FAT32 - 4GB
+* exFAT - 512TB
+* NTFS - 16EB
+
+## Firmware
 
 
 
