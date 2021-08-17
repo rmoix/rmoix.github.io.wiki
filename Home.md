@@ -7,6 +7,8 @@
 * `Focus:` Auto
 * `Filtre ND:` manual segons toqui
 * `Estabilitzador OIS:` ON
+* `Audio:` Auto
+* `Atenció:` Apagar-la un cop s'ha utilitzat (recalentament)
 
 > Nota: el botó FullAuto ha d'estar en OFF
 
