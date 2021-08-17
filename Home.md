@@ -1,9 +1,21 @@
 # Manual JVC GY-HM600
 
+Mode de gravació:
+* `WB:` Preset 5600K o manual
+* `Iris:` Auto
+* `Gain:` 0dB
+* `Focus:` Auto
+* `Filtre ND:` manual segons toqui
+* `Estabilitzador OIS:` ON
+
+> Nota: el botó FullAuto ha d'estar en OFF
+
 ### Balanç de blancs
-Camera process > WB > preset > `5600`  
-Camera process > WB > alternative > `3200`
-> Posem switch a PRESET i si toquem el boto de fer el balanç anem conmutant entre 5600 i 3200
+`Mem B:` ajust manual  
+`Mem A:` ajust manual  
+`PRESET:` 5600K  
+
+> Nota: posem switch a PRESET i si toquem el boto de fer el balanç anem conmutant entre 5600 i 3200
 
 
 ## Configuracions estàtiques
@@ -26,8 +38,8 @@ Camera process > WB > alternative > `3200`
 * `LCD backlight:` bright  
 
 ### System  
-`Format:` Quicktime (H.264)  
-`Resolution:` 1080p50 (XHQ), 4:2:2, 8 bits, 50Mbps 
+* `Format:` Quicktime (H.264)  
+* `Resolution:` 1080p50 (XHQ), 4:2:2, 8 bits, 50Mbps 
 
 
 
