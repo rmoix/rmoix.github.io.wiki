@@ -84,6 +84,6 @@ Version: V0410, Release Date: 2017-03-16
 
 
 ## Referències  
-EBU – Tech 3335 - Assessment of a JVC GY HM600 camera
+EBU – Tech 3335 - Assessment of a JVC GY HM600 camera  
 Servei Tècnic: http://www.adorovideo.com
 
