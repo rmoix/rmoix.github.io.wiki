@@ -99,14 +99,16 @@ Límits de fitxer:
 
 > Precaucions: no portar-lo en zones de pols. 
 
-## Comparativa òptiques
-:  
-:
+## Comparativa càmeres
 
 Ítem | HPX-250 | GY-HM600
------------- | -------------
-Consum | XX | 13W
-Pes | XX | 2,45kg
+--- | --- | ---
+Any | 2011 | 2013
+Consum | 15W | 13W
+Òptica | 22x F1.6 – 3.2, 28 mm – 616 mm | 23x F1.6-3.0, 29 a 667 mm 
+Sensibilitat (1) | F11 (50Hz), 2000 lux | F12 (50Hz), 2000 lux
+
+> (1) La sensibilitat quan més alta millor. A 60Hz sol ser sempre més baixa, p.ex. la JVC a 60Hz és F11. En canvi una Sony 2/3" d'estudi és F13 a 2000 lux.
 
 
 
