@@ -88,4 +88,25 @@ Límits de fitxer:
 [Firmware 4.10](https://www.dropbox.com/s/cbmbpekxx88r589/gyhm600u_v0410.zip?dl=0)  
 [Manual usuari](https://www.dropbox.com/s/weudioyuhol9ild/gyhm600_instructions_LST1463-001A.pdf?dl=0)  
 
+## Trípode
+1. Retirem la càmera, si està posada
+2. Obrim potes
+3. Amb el trípode al terra, afluixem 3 cargols superiors
+4. Estirem de la ròtula cap amunt i apretem cargols
+5. Si necessitem més altura, aixequem les 3 inferiors
+6. Trinquem trípode i posem la càmera a la mida 3.5
+7. Pan: 2, Tilt: 1, Molla: 4
+
+> Precaucions: no portar-lo en zones de pols. 
+
+## Comparativa òptiques
+:  
+:
+
+Ítem | HPX-250 | GY-HM600
+------------ | -------------
+Consum | XX | 13W
+Pes | XX | 2,45kg
+
+
 
