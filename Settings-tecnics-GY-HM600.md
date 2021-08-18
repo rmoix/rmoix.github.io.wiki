@@ -43,6 +43,7 @@ S'ajusta amb les fletxes dreta, esquerra
 * `WB:` 5600 (preset) i 3200 (alternative)
 * `Color gain:` +3 _(saturació, per defecte 0)_
 * `Shooting mode:` standard
+* `WDR:` el mode WDR ideal per gravar objectes sota punts de llum
 
 ### LCD/VF  
 * `LCD backlight:` bright  
@@ -50,6 +51,7 @@ S'ajusta amb les fletxes dreta, esquerra
 ### System  
 * `Format:` Quicktime (H.264)  
 * `Resolution:` 1080p50 (XHQ), 4:2:2, 8 bits, 50Mbps 
+* `Scene Files:` Es poden guardar en "Scene Files" dins de System en la memòria interna o SD
 
 ## Targetes SD:
 `SDHC` ("High Capacity", max 32GB, FAT32 which has a max file size of 4 GB)  
