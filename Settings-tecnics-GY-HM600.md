@@ -102,13 +102,13 @@ Límits de fitxer:
 ## Comparativa càmeres
 
 Ítem | HPX-250 | GY-HM600 | CX350
---- | --- | ---
-Any | 2011 | 2013 | XX
+--- | --- | --- | ---
+Any | 2011 | 2013 | 2019
 Consum | 15W | 13W | 17W
-Pes |2.5kg |x| 1,9kg
+Pes |2.5kg |2.22kg| 1,9kg
 Òptica | 22x, F1.6 – 3.2, 28–616 mm | 23x, F1.6-3.0, 29-667 mm | 20x (32x), f2.8-4.5, 24.5-490 mm
 Sensibilitat (1) | F11 (50Hz), 2000 lux | F12 (50Hz), 2000 lux | F13 (50Hz), 2000 lux
-LCD |x|x|3.2" 1.62Mpix
+LCD |3.5" 0.92Mpix|3.5" 0.92Mpix|3.2" 1.62Mpix
 
 > (1) La sensibilitat quan més alta millor. A 60Hz sol ser sempre més baixa, p.ex. la JVC a 60Hz és F11. En canvi una Sony 2/3" d'estudi és F13 a 2000 lux.
 
