@@ -113,6 +113,6 @@ Sensibilitat (1) | F11 (50Hz), 2000 lux | F12 (50Hz), 2000 lux | F13 (50Hz), 200
 LCD |3.5" 0.92Mpix|3.5" 0.92Mpix|3.2" 1.62Mpix
 
 > (1) La sensibilitat quan més alta millor. A 60Hz sol ser sempre més baixa, p.ex. la JVC a 60Hz és F11. En canvi una Sony 2/3" d'estudi és F13 a 2000 lux.
-
+> Atomos Shinoby: 5.2", 2.07Mpix, 1000nits, 427ppi
 
 
