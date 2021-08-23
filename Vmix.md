@@ -1,3 +1,5 @@
+## Inputs SDI Decklink
+
 Projecte | Input | Resultat
 ---|---|---
 1080p50 | 50i | Perfecte, fluid
@@ -5,4 +7,8 @@ Projecte | Input | Resultat
 1080p25 | 50i | bé, però a salts
 
 > Nota: cal marcar-li explícitament a la input que l'entrada és entrellaçada 50i
+
+## Dante
+
+## Servidor RTMP Nginx
 
