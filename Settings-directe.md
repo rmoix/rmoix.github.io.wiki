@@ -16,8 +16,13 @@ Port: `1935`
 **PASSOS**  
 Engegar docker i donar-li a play      
 LARIX: `rtmp://192.168.1.138/stream/stream1` (IP del Mac, des de LAN)  
-LARIX: `rtmp://<ip externa>/stream/stream1` (des de WAN)  
+LARIX: `rtmp://obscentral.ddns.net/stream/stream1` (IP externa, des de WAN)  
 LIVEU: Cal posar-ho tb a solo.liveu.tv      
 OBS: `add > media source > input > rtmp://192.168.1.138/stream/stream1` (IP del Mac)
+
+**variables:**  
+* IP local del PC (no es fa servir)  
+* IP local del MAC (cal posar-la fixa)
+* IP WAN (utilitzem no-ip per fixar-la tb)
  
 
