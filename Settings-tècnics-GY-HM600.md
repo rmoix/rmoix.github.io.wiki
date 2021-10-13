@@ -17,6 +17,7 @@
 `Mem A:` ajust manual  
 `PRESET:` 5600K  
 > Nota: posem switch a PRESET i si toquem el boto de fer el balanç anem conmutant entre 5600 i 3200
+> Nota: obtingut millors resultats a exteriors amb WB automàtic
 
 ### Shutter Speed
 * OFF  
