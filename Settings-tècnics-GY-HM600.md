@@ -119,7 +119,7 @@ LCD |3.5" 0.92Mpix|3.5" 0.92Mpix|3.2" 1.62Mpix | 3.45" 2.76Mpix
 
 Ítem | Teòric(min) | Real(min)
 --- | --- | --- 
-Bat1 |  |  
+Bat1 | 114 | 37  
 Bat2 |  |  
 Bat3 | 144 | 115 (1h55)
 Sony | |
