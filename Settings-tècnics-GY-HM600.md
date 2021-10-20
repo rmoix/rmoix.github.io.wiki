@@ -124,3 +124,4 @@ Bat1 | 114 | 37
 Bat2 | 194 | 148 (2h28)  
 Bat3 | 144 | 115 (1h55)
 Sony |- |>3h
+Panasonic handycam |-|2h30
