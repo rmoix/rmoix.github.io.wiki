@@ -21,4 +21,21 @@ DC 12V 1A/4W
 
 Manual: [KiloviewE2manual.pdf](https://github.com/rmoix/rmoix.github.io/files/7476471/KiloviewE2manual.pdf)
 
+### Configuració
+Open the WEB browser, directly input the encoder's IP address (default is 192.168.1.168)  
+`admin/admin`  
+Reset
+Actualització firmware  
+DHCP  
+Comprovar que hora és correcte  
+
+
+
+### SRT
+srt://vmixcentral.ddns.net:52001  
+Caller
+Latency: 2000ms  
+streamid: stream1  
+
+
 
