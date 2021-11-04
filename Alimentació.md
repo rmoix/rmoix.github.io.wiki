@@ -19,6 +19,6 @@ USB: `5V`
 # Kiloview E2  
 DC 12V 1A/4W
 
-Manual: 
+Manual: [KiloviewE2manual.pdf](https://github.com/rmoix/rmoix.github.io/files/7476471/KiloviewE2manual.pdf)
 
 
