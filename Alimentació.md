@@ -15,3 +15,10 @@ Output 12V, 3A, 36W
 Capacitat: `6600mAh 95Wh`   
 Voltaje: `14.8V`  
 USB: `5V`
+
+# Kiloview E2  
+DC 12V 1A/4W
+
+Manual: 
+
+
