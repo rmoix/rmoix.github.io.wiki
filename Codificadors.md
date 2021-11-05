@@ -19,6 +19,8 @@ USB: `5V`
 # Kiloview E2  
 DC 12V 1A/4W  
 Either 5.5x2.1 or 5.5x2.5 (blackmagic standard)
+Resposta Abbie:  
+> It is 5.5x2.1mm. The standard is 12V, but I think it is no problem if from 12V to 15V.
 
 Manual: [KiloviewE2manual.pdf](https://github.com/rmoix/rmoix.github.io/files/7476471/KiloviewE2manual.pdf)
 
