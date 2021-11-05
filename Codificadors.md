@@ -17,7 +17,8 @@ Voltaje: `14.8V`
 USB: `5V`
 
 # Kiloview E2  
-DC 12V 1A/4W
+DC 12V 1A/4W  
+Either 5.5x2.1 or 5.5x2.5 (blackmagic standard)
 
 Manual: [KiloviewE2manual.pdf](https://github.com/rmoix/rmoix.github.io/files/7476471/KiloviewE2manual.pdf)
 
