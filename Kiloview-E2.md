@@ -31,20 +31,19 @@ streamid: stream1
 * Pot ser que calgui reiniciar Vmix si no funciona SRT
 * Provat amb bateria externa i tot bé
 * No puc accedir a interfície administrador des de macbook quan em connecto amb els netgear. Sí puc accedir des del iphone si em connecto a la wifi del netgear
+* Provat Vmixcall al macbook connectant a la mateixa wifi del netgear i puc rebre programa bé. (Assegurar-se que audio source és Master a comentarista G2 Vmixcall)
 
 ### Funcionament
 El codificador està sempre emetent a no ser que se li digui STOP des de la interfície web. Si perd xarxa o s'apaga l'aparell, tant bon punt recupera xarxa o es torna a engegar torna a emetre.
-> Temps reconnexió canvi xarxa: 8 seg
+> Temps reconnexió canvi xarxa: 8 seg  
 > Temps reconnexió reinici aparell: 16 seg
 
-## Duració bateries
+## Tests Vmix statistics a casa
 
-Ítem | Teòric(min) | Real(min)
---- | --- | --- 
-Bat0 | 300 | 300 (5h)
-Bat1 | 114 | 37  
-Bat2 | 194 | 148 (2h28)  
-Bat3 | 144 | 115 (1h55)
-Sony |- |>3h
-Panasonic handycam |-|2h30
+Connexió | BW | Packet Loss | RTT | Vmixcall
+--- | --- | --- | --- | ---| 
+Eth | 4,62 | 0% | 1ms | 1800kbps
+Lowi netgear | 4,62 | 0,7% | 55ms | 1800kbps
+Masmovil netgear | 4,62 | 0% | 38ms | 1800kbps
+
 
