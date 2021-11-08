@@ -1,11 +1,3 @@
-# Kiloview E2  
-DC 12V 1A/4W  
-Either 5.5x2.1 or 5.5x2.5 (blackmagic standard)
-Resposta Abbie:  
-> It is 5.5x2.1mm. The standard is 12V, but I think it is no problem if from 12V to 15V.
-
-Manual: [KiloviewE2manual.pdf](https://github.com/rmoix/rmoix.github.io/files/7476471/KiloviewE2manual.pdf)
-
 ### Configuració
 0. Adreça per defecte: 192.168.1.168 admin/admin
 1. Actualitzat firmware. Cal baixar fitxer .bin del [web Kiloview](https://www.kiloview.com/en/support/download/?wpf415_1=NDI%20Series&wpf415_11=NDI%20HX-E2) i fer upload des de la interfície
@@ -45,5 +37,13 @@ Connexió | BW | Packet Loss | RTT | Vmixcall
 Eth | 4,62 | 0% | 1ms | 1800kbps
 Lowi netgear | 4,62 | 0,7% | 55ms | 1800kbps
 Masmovil netgear | 4,62 | 0% | 38ms | 1800kbps
+
+### Alimentació
+DC 12V 1A/4W  
+Either 5.5x2.1 or 5.5x2.5 (blackmagic standard)
+Resposta Abbie:  
+> It is 5.5x2.1mm. The standard is 12V, but I think it is no problem if from 12V to 15V.
+
+Manual: [KiloviewE2manual.pdf](https://github.com/rmoix/rmoix.github.io/files/7476471/KiloviewE2manual.pdf)
 
 
