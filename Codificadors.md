@@ -37,26 +37,14 @@ El codificador està sempre emetent a no ser que se li digui STOP des de la inte
 > Temps reconnexió canvi xarxa: 8 seg
 > Temps reconnexió reinici aparell: 16 seg
 
+## Duració bateries
 
-
-
-
-
-
-## LiveU Solo
-### Website
-The Solo uses **12 Volt, 3 Amp DC power on a 5.5mm diameter, 2.1mm center pin barrel connector**.  It also has an internal battery that can power the unit for 2 hours or more of transmission time. 
-
-Thus, some options to power a unit for long transmissions:
-
-* AC Power - with the included AC to DC adapter  
-* External battery: Any battery that can output 12 or 16 Volts, and includes an adapter for the same size barrel connector
-
-### Alimentador  
-Output 12V, 3A, 36W  
-
-### Bateria V-lock K KYUER 
-Capacitat: `6600mAh 95Wh`   
-Voltaje: `14.8V`  
-USB: `5V`
+Ítem | Teòric(min) | Real(min)
+--- | --- | --- 
+Bat0 | 300 | 300 (5h)
+Bat1 | 114 | 37  
+Bat2 | 194 | 148 (2h28)  
+Bat3 | 144 | 115 (1h55)
+Sony |- |>3h
+Panasonic handycam |-|2h30
 
