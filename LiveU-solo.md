@@ -25,8 +25,8 @@ Kiloview | 2,2s | 1500ms
 Vmixcall | 0,6s | -
 
 Notes:
-> LiveU normal i Kiloview sincronitzats cal que delay kiloview = 5500ms (màx. 5000ms)  
-> LiveU low latency i Kiloview sincronitzats cal que delay kiloview = 1500ms
+> LiveU normal i Kiloview sincronitzats cal que delay kiloview = **5500ms** (màx. 5000ms)  
+> LiveU low latency i Kiloview sincronitzats cal que delay kiloview = **1500ms**
 > SRT caller vs listener delay??  
 > LiveU no LRT, quina font escull?  
 
