@@ -46,4 +46,8 @@ Resposta Abbie:
 
 Manual: [KiloviewE2manual.pdf](https://github.com/rmoix/rmoix.github.io/files/7476471/KiloviewE2manual.pdf)
 
+### Latency
+They don’t need to match, the longest latency of both is the determiner.
+We set the one not under our direct control to 120ms and so can adjust the one under our control to the sweet spot.
+
 
