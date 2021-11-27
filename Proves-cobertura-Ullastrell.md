@@ -4,7 +4,7 @@ Paràmetre | LOWI (sense antena) | (*)LOWI (amb antena) | MM (sense antena) | MM
 --- | --- | --- | --- | --- |
 Ralletes | 2 de 5  | 5 de 5  | 2 de 5  | 4 de 5
 RSRP | -109dBm| -85dBm | -111dBm | -90dBm
-Quality | 42dBm | 67dBm | 44dbM | 48dBm
+Quality | 42dBm | 67dBm | 44dBm | 48dBm
 Velocitat (Download/Upload) | 12Mbps/4Mbps | 46Mbps/32Mbps | 2,2Mbps/2,9Mbps | 16Mbps/20Mbps
 
 ### Observacions
