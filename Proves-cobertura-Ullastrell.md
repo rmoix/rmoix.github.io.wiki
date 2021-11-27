@@ -11,3 +11,9 @@ Velocitat (Download/Upload) | 12Mbps/4Mbps | 46Mbps/32Mbps | 2,2Mbps/2,9Mbps | 1
 * **RSRP** (Received Signal Reference Power = Signal level of just our site’s cell broadcast info, not traffic): quan més alta (valor menys negatiu) millor
 * **Quality**: quan més alta millor
 * **(*)** Opció més favorable
+
+
+### Ubicacions
+**Jardinets infantils:** Molt mala cobertura, apartat de la zona on passa l'acció   
+**Darrera paret cases:** Zona araserada, prop casa per alimentació 220v, bona cobertura  
+**Zona mirador:** Terra inclinat, molt bona cobertura, zona estreta, corrent cal travessar carrer o bé caixetí endesa ajuntament o farola.  
