@@ -12,6 +12,13 @@ Velocitat (Download/Upload) | 12Mbps/4Mbps | 46Mbps/32Mbps | 2,2Mbps/2,9Mbps | 1
 * **Quality**: quan més alta millor
 * **(*)** Opció més favorable
 
+![IMG_0304](https://user-images.githubusercontent.com/16953035/143681910-9b53a091-2796-49c7-9592-bab373b919e9.PNG)
+_Paràmetres Netgear LOWI amb antena_
+
+![IMG_0305](https://user-images.githubusercontent.com/16953035/143681914-52e8a261-6057-4689-94de-87e62ca76366.PNG)
+_Test velocitat LOWI amb antena_
+
+
 
 ### Ubicacions
 **Jardinets infantils:** Molt mala cobertura, apartat de la zona on passa l'acció   
