@@ -15,7 +15,8 @@
 ### Balanç de blancs
 `Mem B:` ajust manual  
 `Mem A:` ajust manual  
-`PRESET:` 5600K  
+`PRESET:` 5600K 
+`FAW`: Automàtic 
 > Nota: posem switch a PRESET i si toquem el boto de fer el balanç anem conmutant entre 5600 i 3200  
 > Nota: obtingut millors resultats a exteriors amb WB automàtic
 
