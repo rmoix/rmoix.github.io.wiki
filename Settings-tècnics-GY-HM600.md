@@ -5,6 +5,7 @@
 * `Iris:` Auto
 * `Gain:` 0dB
 * `Focus:` Auto
+* `Shutter:` 1/100 
 * `Filtre ND:` manual segons toqui
 * `Estabilitzador OIS:` ON
 * `Audio:` Auto
