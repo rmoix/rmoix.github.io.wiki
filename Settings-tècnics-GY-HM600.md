@@ -12,6 +12,8 @@
 
 > Nota: el botó FullAuto ha d'estar en OFF
 
+<img width="662" alt="image" src="https://user-images.githubusercontent.com/16953035/227557908-a38e421f-e339-4072-a01a-d5ddffa7d5a7.png">
+
 ### Balanç de blancs
 `Mem B:` ajust manual  
 `Mem A:` ajust manual  
