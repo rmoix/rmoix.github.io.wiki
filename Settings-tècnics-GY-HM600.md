@@ -1,7 +1,7 @@
 # JVC GY-HM600
 
 ### Configuració recomanada per defecte
-* `WB:` Preset 5600K o manual
+* `WB:` FAW (balanç automàtic)
 * `Iris:` Auto
 * `Gain:` 0dB
 * `Focus:` Auto
