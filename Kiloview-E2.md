@@ -21,7 +21,6 @@ streamid: stream1
 * Provat a 1Mbps i es veu prou bé (pixela una mica amb moviment, però aprofitable)
 * Provat a 10Mbps i es veu molt bé. Un bon compromís és 4Mbps
 * Pot ser que calgui reiniciar Vmix si no funciona SRT
-* Provat amb bateria externa i tot bé
 * No puc accedir a interfície administrador des de macbook quan em connecto amb els netgear. Sí puc accedir des del iphone si em connecto a la wifi del netgear
 * Provat Vmixcall al macbook connectant a la mateixa wifi del netgear i puc rebre programa bé. (Assegurar-se que audio source és Master a comentarista G2 Vmixcall)
 
