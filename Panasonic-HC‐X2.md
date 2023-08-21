@@ -1,11 +1,11 @@
 ### Configuració estàndard  
-`WB:` **ATW** (A)
-`Gain:` **0dB** (M)
-`Shutter:` **1/100** (M)
-`Iris:` **STD** (Standard AUTO Iris)
-`Gain:` **0dB** (M)
-`ND:` **el que demani** (M)
-`Steady:` **ON** (M)
+`WB:` **ATW** (A)  
+`Gain:` **0dB** (M)  
+`Shutter:` **1/100** (M)  
+`Iris:` **STD** (Standard AUTO Iris)  
+`Gain:` **0dB** (M)  
+`ND:` **el que demani** (M)  
+`Steady:` **ON** (M)  
 
 ### User Buttons
 `USER1:` START STREAMING  
