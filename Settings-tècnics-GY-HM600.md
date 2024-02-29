@@ -125,9 +125,12 @@ LCD |3.5" 0.92Mpix|3.5" 0.92Mpix|3.2" 1.62Mpix | 3.5" 2.76 Mpix|3.45" 2.76Mpix
 
 Ítem | Teòric(min) | Real(min)
 --- | --- | --- 
-Bat0 | 300 | 300 (5h)
-Bat1 | 114 | 37  
-Bat2 | 194 | 148 (2h28)  
-Bat3 | 144 | 115 (1h55)
+JVC Bat0 | 300 | 300 (5h)
+JVC Bat1 | 114 | 37  
+JVC Bat2 | 194 | 148 (2h28)  
+JVC Bat3 | 144 | 115 (1h55)
 Sony |- |>3h
 Panasonic handycam |-|2h30
+Dyna 155Wh | 320 | ?
+
+> Consum Panasonic AG-PX5000: 29W
