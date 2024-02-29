@@ -131,6 +131,6 @@ JVC Bat2 | 194 | 148 (2h28)
 JVC Bat3 | 144 | 115 (1h55)
 Sony |- |>3h
 Panasonic handycam |-|2h30
-Dyna 155Wh | 320 | ?
+Dyna 155Wh | 320 | 206 (3h26)
 
 > Consum Panasonic AG-PX5000: 29W
