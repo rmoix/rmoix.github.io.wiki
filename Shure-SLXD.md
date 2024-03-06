@@ -19,4 +19,13 @@
 
 > En la AJ-PX5000 Amb el limiter a ON sí pot arribar a saturar.
 
+### Distance
+Power | distance
+-- |--
+1mW | 20m
+10mW | 50m
+30mw | 60m
+
+
+
  
