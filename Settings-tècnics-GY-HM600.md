@@ -1,7 +1,7 @@
 # JVC GY-HM600
 
 ### Configuració recomanada per defecte
-`WB:` **3200ºK** (Apretar botó WHT BAL i treure mode AUTO, després switch a PRESET i amb el botó de fer balanç (rodona i dos triangulets a sota alternem entre 5600 i 3200; Si volem fer balanç a superfície blanca posar una de les memòries (A o B) i apretar botó balanç (rodona i dos triangulets) durant uns segons pàg.53)   
+`WB:` **3200ºK** (Apretar botó WHT BAL i treure mode AUTO, després switch a PRESET i amb el botó de fer balanç (rodona i dos triangulets a sota alternem entre 5600 i 3200; Si volem fer balanç a superfície blanca posar una de les memòries (A o B) i apretar botó balanç (rodona i dos triangulets) durant uns segons; pàg.53)   
 `Iris:` **Manual**  
 `Gain:` **0dB**  
 `Focus:` **Auto**  
@@ -13,7 +13,7 @@
 `Atenció:` Apagar-la un cop s'ha utilitzat (recalentament)    
 `Atenció:` No confondre carregador vs alimentador  
 
-[Manual usuari](https://www.dropbox.com/s/weudioyuhol9ild/gyhm600_instructions_LST1463-001A.pdf?dl=0&page=51)  
+[Manual GY-HM600](https://www.dropbox.com/s/weudioyuhol9ild/gyhm600_instructions_LST1463-001A.pdf?dl=0&page=51)  
 
 > Nota: el botó FullAuto ha d'estar en OFF
 
