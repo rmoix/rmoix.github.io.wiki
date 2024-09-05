@@ -1,15 +1,17 @@
 # JVC GY-HM600
 
 ### Configuració recomanada per defecte
-* `WB:` FAW (balanç automàtic)  
-* `Iris:` Auto
-* `Gain:` 0dB
-* `Focus:` Auto
-* `Shutter:` 1/100 
-* `Filtre ND:` manual segons toqui
-* `Estabilitzador OIS:` ON
-* `Audio:` Auto
-* `Atenció:` Apagar-la un cop s'ha utilitzat (recalentament)
+`WB:` **3200ºK** (Posar switch a PRESET, si toquem el boto de fer el balanç anem conmutant entre 5600 i 3200)   
+`Iris:` **Manual**  
+`Gain:` **0dB**  
+`Focus:` **Auto**  
+`Shutter:` **OFF** (   
+`Filtre ND:` tret  
+`Estabilitzador OIS:` ON  
+`Audio:` Auto  
+`Sortida simultània:` Menu A/V > Video set > HDMI/SDI out > HDMI+SDI
+`Atenció:` Apagar-la un cop s'ha utilitzat (recalentament)  
+`Atenció:` No confondre carregador vs alimentador  
 
 > Nota: el botó FullAuto ha d'estar en OFF
 
