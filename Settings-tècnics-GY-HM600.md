@@ -5,8 +5,8 @@
 `Iris:` **Manual**  
 `Gain:` **0dB**  
 `Focus:` **Auto**  
-`Shutter:` **OFF** (   
-`Filtre ND:` tret  
+`Shutter:` **OFF** (Apretar botó SHUTTER fins que "A" desaparegui)   
+`Filtre ND:` **tret**  
 `Estabilitzador OIS:` ON  
 `Audio:` Auto  
 `Sortida simultània:` Menu A/V > Video set > HDMI/SDI out > HDMI+SDI
