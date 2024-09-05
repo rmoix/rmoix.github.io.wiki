@@ -11,7 +11,11 @@
 `Audio:` Auto  
 `Sortida simultània:` Menu A/V > Video set > HDMI/SDI out > HDMI+SDI
 `Atenció:` Apagar-la un cop s'ha utilitzat (recalentament)  
-`Atenció:` No confondre carregador vs alimentador  
+`Atenció:` No confondre carregador vs alimentador 
+
+[Nombre del PDF](https://drive.google.com/file/d/1aOQIDDWsuspl3RuYaqEP4X0eR6wkIBXU/preview#page=5)
+
+ 
 
 > Nota: el botó FullAuto ha d'estar en OFF
 
