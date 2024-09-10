@@ -32,5 +32,9 @@
 `Atenció:` Apagar-la un cop s'ha utilitzat (recalentament)    
 `Atenció:` No confondre carregador vs alimentador 
 
+[Manual GY-HM600](https://www.dropbox.com/s/weudioyuhol9ild/gyhm600_instructions_LST1463-001A.pdf?dl=0&page=51)
+
+
+
 
  
