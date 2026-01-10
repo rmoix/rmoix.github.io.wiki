@@ -17,6 +17,7 @@ Latency: 2000ms
 streamid: stream1 
 
 ### Observacions
+* No s'ha de posar "srt" al camp de destí
 * No hi ha diferència apreciable entre 720p i 1080p (posat a 720p)
 * Provat a 1Mbps i es veu prou bé (pixela una mica amb moviment, però aprofitable)
 * Provat a 10Mbps i es veu molt bé. Un bon compromís és 4Mbps
